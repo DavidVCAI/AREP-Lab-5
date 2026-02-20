@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langchain-pinecone
+langchain-community
+langchain-text-splitters
+bs4
+pinecone
